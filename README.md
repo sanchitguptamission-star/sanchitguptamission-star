@@ -2,7 +2,7 @@
 
 ### Building things. Breaking things. Learning how things work.
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning;Open+Source+Enthusiast;Future+Software+Engineer;Building+Something+Interesting](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=AI+%26+Machine+Learning;Open+Source+Enthusiast;Future+Software+Engineer;Building+Something+Interesting)..." /> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning;Open+Source+Enthusiast;Future+Software+Engineer;Building+Something+Interesting](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=AI+%26+Machine+Learning;Open+Source+Enthusiast;Future+Software+Engineer;Building+Something+Interesting)" /> \</p>
 
 ---
 
@@ -18,7 +18,9 @@
 
 ### ⚙️ Tech Stack
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,docker,linux,vscode](https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,docker,linux,vscode)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,docker,linux,vscode](https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,docker,linux,vscode)" />
+\</p>
 
 ---
 
@@ -36,6 +38,10 @@
 
 ---
 
-\<p align="center">   \<i>"The best way to predict the future is to build it."\</i> \</p>
+\<p align="center">
+&#x20; \<i>"The best way to predict the future is to build it."\</i>
+\</p>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
